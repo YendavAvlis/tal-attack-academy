@@ -1,0 +1,1 @@
+Cburnett chess pieces: Colin M. L. Burnett, GPL-2.0-or-later. Editable SVG source: https://github.com/lichess-org/lila/tree/eab0a91b911ee3ff50b29743fe017000c4e68932/public/piece/cburnett/ . License: LICENSE.txt.
